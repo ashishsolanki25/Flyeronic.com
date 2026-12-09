@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Poppins, Inter } from "next/font/google";
 import Script from "next/script";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Providers } from "@/components/providers";
 import { ScrollAnimation } from "@/components/scroll-animation";
 import { WhatsAppButton } from "@/components/ui/whatsapp-button";
@@ -151,6 +152,7 @@ export default function RootLayout({
         <ScrollAnimation />
         <Providers>{children}</Providers>
         <WhatsAppButton />
+        <SpeedInsights />
 
         {/* Meta Pixel Code */}
         <Script id="meta-pixel" strategy="afterInteractive">
